@@ -219,7 +219,6 @@ vendor/lib64/libsubsystem_control.so
 vendor/lib64/libtriplecam_optical_zoom_aec.so
 vendor/lib64/libtzdrmgenprov.so
 vendor/lib64/libWaterMark.so
-vendor/lib64/vendor.qti.hardware.camera.postproc@1.0.so
 
 # Camera-arcsoft
 odm/lib64/libarcsoft_beautyshot.so:vendor/lib64/libarcsoft_beautyshot.so
